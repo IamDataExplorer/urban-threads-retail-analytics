@@ -1,0 +1,6 @@
+store_id,store_name,city,region,store_type,opening_date
+ST01,Urban Threads - Pune FC Road,Pune,West,Flagship,2019-03-15
+ST02,Urban Threads - Mumbai Andheri,Mumbai,West,Flagship,2018-11-01
+ST03,Urban Threads - Bangalore Indiranagar,Bangalore,South,Standard,2020-06-20
+ST04,Urban Threads - Delhi CP,Delhi,North,Standard,2021-01-10
+ST05,Urban Threads - Hyderabad Banjara Hills,Hyderabad,South,Outlet,2022-08-05

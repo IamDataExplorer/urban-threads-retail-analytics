@@ -1,0 +1,97 @@
+sku,product_name,category,sub_category,brand,unit_cost,mrp
+UT-1001,Urbanica Shirt 1,Men,Shirts,Urbanica,1514.91,2449.0
+UT-1002,StreetLine Shirt 2,Men,Shirts,StreetLine,822.56,1459.0
+UT-1003,Cotton Craft Shirt 3,Men,Shirts,Cotton Craft,1699.3,3639.0
+UT-1004,Metro Fit Shirt 4,Men,Shirts,Metro Fit,1995.14,3329.0
+UT-1005,Weave & Co Shirt 5,Men,Shirts,Weave & Co,1101.65,1789.0
+UT-1006,Urbanica Shirt 6,Men,Shirts,Urbanica,715.41,1429.0
+UT-1007,Urbanica T-Shirt 1,Men,T-Shirts,Urbanica,350.42,619.0
+UT-1008,StreetLine T-Shirt 2,Men,T-Shirts,StreetLine,1534.78,3119.0
+UT-1009,Cotton Craft T-Shirt 3,Men,T-Shirts,Cotton Craft,718.84,1489.0
+UT-1010,Metro Fit T-Shirt 4,Men,T-Shirts,Metro Fit,1837.92,2949.0
+UT-1011,Weave & Co T-Shirt 5,Men,T-Shirts,Weave & Co,1831.06,3949.0
+UT-1012,Urbanica T-Shirt 6,Men,T-Shirts,Urbanica,946.48,1629.0
+UT-1013,Urbanica Jean 1,Men,Jeans,Urbanica,2118.7,3959.0
+UT-1014,StreetLine Jean 2,Men,Jeans,StreetLine,476.22,799.0
+UT-1015,Cotton Craft Jean 3,Men,Jeans,Cotton Craft,1910.24,3979.0
+UT-1016,Metro Fit Jean 4,Men,Jeans,Metro Fit,1833.54,3999.0
+UT-1017,Weave & Co Jean 5,Men,Jeans,Weave & Co,1318.83,3139.0
+UT-1018,Urbanica Jean 6,Men,Jeans,Urbanica,1019.22,2079.0
+UT-1019,Urbanica Jacket 1,Men,Jackets,Urbanica,1875.87,3929.0
+UT-1020,StreetLine Jacket 2,Men,Jackets,StreetLine,1937.24,3989.0
+UT-1021,Cotton Craft Jacket 3,Men,Jackets,Cotton Craft,1638.69,2679.0
+UT-1022,Metro Fit Jacket 4,Men,Jackets,Metro Fit,733.01,1339.0
+UT-1023,Weave & Co Jacket 5,Men,Jackets,Weave & Co,451.6,809.0
+UT-1024,Urbanica Jacket 6,Men,Jackets,Urbanica,491.9,899.0
+UT-1025,Urbanica Kurta 1,Women,Kurtas,Urbanica,1507.8,2849.0
+UT-1026,StreetLine Kurta 2,Women,Kurtas,StreetLine,1003.34,1769.0
+UT-1027,Cotton Craft Kurta 3,Women,Kurtas,Cotton Craft,807.26,1899.0
+UT-1028,Metro Fit Kurta 4,Women,Kurtas,Metro Fit,1531.27,3199.0
+UT-1029,Weave & Co Kurta 5,Women,Kurtas,Weave & Co,625.16,1359.0
+UT-1030,Urbanica Kurta 6,Women,Kurtas,Urbanica,610.46,1159.0
+UT-1031,Urbanica Dresse 1,Women,Dresses,Urbanica,2180.09,4599.0
+UT-1032,StreetLine Dresse 2,Women,Dresses,StreetLine,1358.2,2919.0
+UT-1033,Cotton Craft Dresse 3,Women,Dresses,Cotton Craft,1901.42,4219.0
+UT-1034,Metro Fit Dresse 4,Women,Dresses,Metro Fit,735.19,1199.0
+UT-1035,Weave & Co Dresse 5,Women,Dresses,Weave & Co,899.36,1629.0
+UT-1036,Urbanica Dresse 6,Women,Dresses,Urbanica,700.87,1649.0
+UT-1037,Urbanica Top 1,Women,Tops,Urbanica,1965.1,3639.0
+UT-1038,StreetLine Top 2,Women,Tops,StreetLine,1545.33,2959.0
+UT-1039,Cotton Craft Top 3,Women,Tops,Cotton Craft,2037.64,4009.0
+UT-1040,Metro Fit Top 4,Women,Tops,Metro Fit,803.27,1439.0
+UT-1041,Weave & Co Top 5,Women,Tops,Weave & Co,1366.6,2469.0
+UT-1042,Urbanica Top 6,Women,Tops,Urbanica,1410.71,3269.0
+UT-1043,Urbanica Legging 1,Women,Leggings,Urbanica,1058.86,1879.0
+UT-1044,StreetLine Legging 2,Women,Leggings,StreetLine,2195.32,4409.0
+UT-1045,Cotton Craft Legging 3,Women,Leggings,Cotton Craft,472.73,769.0
+UT-1046,Metro Fit Legging 4,Women,Leggings,Metro Fit,508.33,1069.0
+UT-1047,Weave & Co Legging 5,Women,Leggings,Weave & Co,1804.95,3499.0
+UT-1048,Urbanica Legging 6,Women,Leggings,Urbanica,420.7,799.0
+UT-1049,Urbanica Boys Wear 1,Kids,Boys Wear,Urbanica,2192.63,4439.0
+UT-1050,StreetLine Boys Wear 2,Kids,Boys Wear,StreetLine,2145.05,4909.0
+UT-1051,Cotton Craft Boys Wear 3,Kids,Boys Wear,Cotton Craft,321.81,699.0
+UT-1052,Metro Fit Boys Wear 4,Kids,Boys Wear,Metro Fit,1595.25,3239.0
+UT-1053,Weave & Co Boys Wear 5,Kids,Boys Wear,Weave & Co,806.97,1699.0
+UT-1054,Urbanica Boys Wear 6,Kids,Boys Wear,Urbanica,511.95,999.0
+UT-1055,Urbanica Girls Wear 1,Kids,Girls Wear,Urbanica,1162.08,2749.0
+UT-1056,StreetLine Girls Wear 2,Kids,Girls Wear,StreetLine,1964.12,3559.0
+UT-1057,Cotton Craft Girls Wear 3,Kids,Girls Wear,Cotton Craft,1251.11,2179.0
+UT-1058,Metro Fit Girls Wear 4,Kids,Girls Wear,Metro Fit,2033.99,4669.0
+UT-1059,Weave & Co Girls Wear 5,Kids,Girls Wear,Weave & Co,867.05,1829.0
+UT-1060,Urbanica Girls Wear 6,Kids,Girls Wear,Urbanica,1457.04,2509.0
+UT-1061,Urbanica Sneaker 1,Footwear,Sneakers,Urbanica,1748.77,3549.0
+UT-1062,StreetLine Sneaker 2,Footwear,Sneakers,StreetLine,1779.39,3599.0
+UT-1063,Cotton Craft Sneaker 3,Footwear,Sneakers,Cotton Craft,301.09,559.0
+UT-1064,Metro Fit Sneaker 4,Footwear,Sneakers,Metro Fit,337.01,789.0
+UT-1065,Weave & Co Sneaker 5,Footwear,Sneakers,Weave & Co,1969.57,4459.0
+UT-1066,Urbanica Sneaker 6,Footwear,Sneakers,Urbanica,884.28,1459.0
+UT-1067,Urbanica Sandal 1,Footwear,Sandals,Urbanica,1968.22,4639.0
+UT-1068,StreetLine Sandal 2,Footwear,Sandals,StreetLine,462.74,919.0
+UT-1069,Cotton Craft Sandal 3,Footwear,Sandals,Cotton Craft,431.5,949.0
+UT-1070,Metro Fit Sandal 4,Footwear,Sandals,Metro Fit,1755.09,2989.0
+UT-1071,Weave & Co Sandal 5,Footwear,Sandals,Weave & Co,1203.04,2449.0
+UT-1072,Urbanica Sandal 6,Footwear,Sandals,Urbanica,803.61,1849.0
+UT-1073,Urbanica Formal Shoe 1,Footwear,Formal Shoes,Urbanica,1103.96,1949.0
+UT-1074,StreetLine Formal Shoe 2,Footwear,Formal Shoes,StreetLine,1324.66,2889.0
+UT-1075,Cotton Craft Formal Shoe 3,Footwear,Formal Shoes,Cotton Craft,682.19,1259.0
+UT-1076,Metro Fit Formal Shoe 4,Footwear,Formal Shoes,Metro Fit,2190.78,4639.0
+UT-1077,Weave & Co Formal Shoe 5,Footwear,Formal Shoes,Weave & Co,1132.39,2279.0
+UT-1078,Urbanica Formal Shoe 6,Footwear,Formal Shoes,Urbanica,529.91,939.0
+UT-1079,Urbanica Bag 1,Accessories,Bags,Urbanica,942.36,1949.0
+UT-1080,StreetLine Bag 2,Accessories,Bags,StreetLine,737.22,1309.0
+UT-1081,Cotton Craft Bag 3,Accessories,Bags,Cotton Craft,434.89,919.0
+UT-1082,Metro Fit Bag 4,Accessories,Bags,Metro Fit,734.99,1709.0
+UT-1083,Weave & Co Bag 5,Accessories,Bags,Weave & Co,1933.31,3199.0
+UT-1084,Urbanica Bag 6,Accessories,Bags,Urbanica,752.21,1609.0
+UT-1085,Urbanica Belt 1,Accessories,Belts,Urbanica,707.05,1209.0
+UT-1086,StreetLine Belt 2,Accessories,Belts,StreetLine,2077.48,4269.0
+UT-1087,Cotton Craft Belt 3,Accessories,Belts,Cotton Craft,1198.07,2669.0
+UT-1088,Metro Fit Belt 4,Accessories,Belts,Metro Fit,1834.24,3209.0
+UT-1089,Weave & Co Belt 5,Accessories,Belts,Weave & Co,484.17,939.0
+UT-1090,Urbanica Belt 6,Accessories,Belts,Urbanica,1104.8,2179.0
+UT-1091,Urbanica Watche 1,Accessories,Watches,Urbanica,1685.24,3599.0
+UT-1092,StreetLine Watche 2,Accessories,Watches,StreetLine,2169.91,3639.0
+UT-1093,Cotton Craft Watche 3,Accessories,Watches,Cotton Craft,1064.98,1989.0
+UT-1094,Metro Fit Watche 4,Accessories,Watches,Metro Fit,1937.18,3479.0
+UT-1095,Weave & Co Watche 5,Accessories,Watches,Weave & Co,661.4,1299.0
+UT-1096,Urbanica Watche 6,Accessories,Watches,Urbanica,1101.58,2009.0
