@@ -1,50 +1,50 @@
-campaign_id,campaign_name,channel,start_date,end_date,budget_(inr),impressions,clicks,target_city,promo_code,notes
-CMP002,End of Season Push Jan 2025,Email,2025-01-05,2025-01-10,120000,2604832,72847,All India,EOSS30,Budget revised mid-flight
-CMP003,Festive Push Jan 2025,Influencer,2025-01-01,2025-01-11,40000,735512,21467,Mumbai,FLASH15,Approved by CMO
-CMP004,New Arrivals Push Jan 2025,Influencer,2025-01-06,2025-01-11,60000,739507,26646,All India,,
-CMP005,Summer Push Jan 2025,Instagram Ads,2025-01-02,2025-01-22,25000,570563,11038,All India,WELCOME10,Approved by CMO
-CMP006,New Arrivals Push Jan 2025,Influencer,2025-01-06,2025-01-25,40000,875455,10791,Hyderabad,SUMMER25,Approved by CMO
-CMP007,Flash Sale Push Feb 2025,Influencer,2025-02-03,2025-02-20,25000,348539,14938,Bangalore,FEST20,
-CMP008,End of Season Push Feb 2025,Influencer,2025-02-01,2025-02-10,40000,748209,24913,All India,FEST20,Budget revised mid-flight
-CMP009,End of Season Push Feb 2025,Google Ads,2025-02-06,2025-02-22,120000,2270969,40147,Delhi,WELCOME10,Rerun of last month
-CMP010,Summer Push Feb 2025,Facebook Ads,2025-02-05,2025-02-24,80000,1218761,48424,All India,FEST20,Approved by CMO
-CMP011,Summer Push Mar 2025,Google Ads,2025-03-05,2025-03-19,40000,545104,12446,All India,FLASH15,Budget revised mid-flight
-CMP012,End of Season Push Mar 2025,Influencer,2025-03-01,2025-03-19,25000,321786,13443,All India,EOSS30,
-CMP013,Summer Push Mar 2025,Influencer,2025-03-02,2025-03-08,60000,1133470,30201,Delhi,SUMMER25,Budget revised mid-flight
-CMP014,End of Season Push Mar 2025,Email,2025-03-05,2025-03-25,80000,1454143,33355,Bangalore,SUMMER25,
-CMP015,Wedding Season Push Mar 2025,Google Ads,2025-03-05,2025-03-18,120000,2815585,69000,Hyderabad,WELCOME10,Rerun of last month
-CMP016,New Arrivals Push Apr 2025,Instagram Ads,2025-04-01,2025-04-07,60000,976186,34460,All India,SUMMER25,
-CMP017,Wedding Season Push Apr 2025,Facebook Ads,2025-04-06,2025-04-21,15000,146161,6351,Hyderabad,FLASH15,Approved by CMO
-CMP018,Summer Push Apr 2025,Facebook Ads,2025-04-01,2025-04-10,60000,794056,26428,All India,,
-CMP019,Festive Push Apr 2025,Influencer,2025-04-03,2025-04-21,25000,349328,5650,Hyderabad,FEST20,
-CMP020,Flash Sale Push May 2025,Instagram Ads,2025-05-04,2025-05-21,60000,1356046,48631,All India,,
-CMP021,Summer Push May 2025,Google Ads,2025-05-05,2025-05-22,120000,2230135,82014,All India,WELCOME10,
-CMP022,Flash Sale Push May 2025,Email,2025-05-05,2025-05-17,25000,338720,12689,Pune,FEST20,
-CMP023,Flash Sale Push May 2025,Instagram Ads,2025-05-03,2025-05-20,40000,830003,26669,All India,,Approved by CMO
-CMP024,Festive Push Jun 2025,Facebook Ads,2025-06-04,2025-06-16,60000,960238,18583,All India,EOSS30,Budget revised mid-flight
-CMP025,End of Season Push Jun 2025,Instagram Ads,2025-06-01,2025-06-20,80000,1600569,38417,Pune,EOSS30,
-CMP026,Wedding Season Push Jun 2025,Google Ads,2025-06-01,2025-06-09,40000,426869,11431,All India,,Approved by CMO
-CMP027,End of Season Push Jul 2025,Instagram Ads,2025-07-03,2025-07-22,15000,256364,2657,All India,FEST20,
-CMP028,End of Season Push Jul 2025,Google Ads,2025-07-01,2025-07-13,40000,685506,17847,Pune,SUMMER25,Rerun of last month
-CMP029,New Arrivals Push Jul 2025,Instagram Ads,2025-07-06,2025-07-26,25000,211341,3373,All India,WELCOME10,
-CMP030,End of Season Push Jul 2025,Google Ads,2025-07-05,2025-07-24,15000,121795,4810,Hyderabad,FEST20,Rerun of last month
-CMP031,Flash Sale Push Aug 2025,Google Ads,2025-08-01,2025-08-14,40000,393489,11066,All India,FLASH15,Approved by CMO
-CMP032,Wedding Season Push Aug 2025,Google Ads,2025-08-02,2025-08-12,25000,542052,15838,Delhi,FLASH15,Budget revised mid-flight
-CMP033,Festive Push Aug 2025,Facebook Ads,2025-08-05,2025-08-14,40000,620710,14527,Delhi,SUMMER25,
-CMP034,Festive Push Aug 2025,Google Ads,2025-08-01,2025-08-18,15000,333995,14151,Pune,EOSS30,
-CMP035,Wedding Season Push Aug 2025,Instagram Ads,2025-08-04,2025-08-09,120000,2340277,81342,Delhi,FLASH15,Budget revised mid-flight
-CMP036,Festive Push Sep 2025,Instagram Ads,2025-09-01,2025-09-19,120000,1091341,25524,All India,,Approved by CMO
-CMP037,Festive Push Sep 2025,Facebook Ads,2025-09-03,2025-09-14,25000,489827,9884,Bangalore,FLASH15,Approved by CMO
-CMP038,Festive Push Sep 2025,Google Ads,2025-09-01,2025-09-15,40000,858489,20544,Delhi,SUMMER25,Approved by CMO
-CMP039,Flash Sale Push Oct 2025,Influencer,2025-10-02,2025-10-07,80000,1334627,51963,All India,FLASH15,Approved by CMO
-CMP040,Flash Sale Push Oct 2025,Instagram Ads,2025-10-05,2025-10-21,40000,596796,15168,All India,WELCOME10,Rerun of last month
-CMP041,End of Season Push Oct 2025,Instagram Ads,2025-10-01,2025-10-11,40000,609212,17715,All India,SUMMER25,Rerun of last month
-CMP042,New Arrivals Push Oct 2025,Facebook Ads,2025-10-01,2025-10-19,40000,577144,20056,All India,WELCOME10,
-CMP043,End of Season Push Nov 2025,Instagram Ads,2025-11-01,2025-11-13,40000,560812,10191,All India,EOSS30,Budget revised mid-flight
-CMP044,End of Season Push Nov 2025,Influencer,2025-11-06,2025-11-12,25000,463565,11603,Mumbai,FLASH15,Budget revised mid-flight
-CMP045,New Arrivals Push Nov 2025,Google Ads,2025-11-01,2025-11-15,80000,1842056,42412,Pune,SUMMER25,Rerun of last month
-CMP046,Flash Sale Push Nov 2025,Google Ads,2025-11-05,2025-11-17,15000,156108,4582,Delhi,,
-CMP047,End of Season Push Dec 2025,Google Ads,2025-12-06,2025-12-16,15000,256465,9394,Bangalore,SUMMER25,
-CMP048,Wedding Season Push Dec 2025,Instagram Ads,2025-12-06,2025-12-16,80000,1344783,52038,Hyderabad,SUMMER25,Budget revised mid-flight
-CMP049,Festive Push Dec 2025,Google Ads,2025-12-03,2025-12-13,80000,911513,22191,Hyderabad,FEST20,Approved by CMO
-CMP050,New Arrivals Push Dec 2025,Facebook Ads,2025-12-05,2025-12-22,120000,1323002,54015,All India,EOSS30,Budget revised mid-flight
+campaign_id,campaign_name,channel,start_date,end_date,budget_inr,impressions,clicks,target_city,promo_code,notes
+CMP002,End of Season Push Jan 2025,Email,1/5/2025,1/10/2025,120000,2604832,72847,All India,EOSS30,Budget revised mid-flight
+CMP003,Festive Push Jan 2025,Influencer,1/1/2025,1/11/2025,40000,735512,21467,Mumbai,FLASH15,Approved by CMO
+CMP004,New Arrivals Push Jan 2025,Influencer,1/6/2025,1/11/2025,60000,739507,26646,All India,,
+CMP005,Summer Push Jan 2025,Instagram Ads,1/2/2025,1/22/2025,25000,570563,11038,All India,WELCOME10,Approved by CMO
+CMP006,New Arrivals Push Jan 2025,Influencer,1/6/2025,1/25/2025,40000,875455,10791,Hyderabad,SUMMER25,Approved by CMO
+CMP007,Flash Sale Push Feb 2025,Influencer,2/3/2025,2/20/2025,25000,348539,14938,Bangalore,FEST20,
+CMP008,End of Season Push Feb 2025,Influencer,2/1/2025,2/10/2025,40000,748209,24913,All India,FEST20,Budget revised mid-flight
+CMP009,End of Season Push Feb 2025,Google Ads,2/6/2025,2/22/2025,120000,2270969,40147,Delhi,WELCOME10,Rerun of last month
+CMP010,Summer Push Feb 2025,Facebook Ads,2/5/2025,2/24/2025,80000,1218761,48424,All India,FEST20,Approved by CMO
+CMP011,Summer Push Mar 2025,Google Ads,3/5/2025,3/19/2025,40000,545104,12446,All India,FLASH15,Budget revised mid-flight
+CMP012,End of Season Push Mar 2025,Influencer,3/1/2025,3/19/2025,25000,321786,13443,All India,EOSS30,
+CMP013,Summer Push Mar 2025,Influencer,3/2/2025,3/8/2025,60000,1133470,30201,Delhi,SUMMER25,Budget revised mid-flight
+CMP014,End of Season Push Mar 2025,Email,3/5/2025,3/25/2025,80000,1454143,33355,Bangalore,SUMMER25,
+CMP015,Wedding Season Push Mar 2025,Google Ads,3/5/2025,3/18/2025,120000,2815585,69000,Hyderabad,WELCOME10,Rerun of last month
+CMP016,New Arrivals Push Apr 2025,Instagram Ads,4/1/2025,4/7/2025,60000,976186,34460,All India,SUMMER25,
+CMP017,Wedding Season Push Apr 2025,Facebook Ads,4/6/2025,4/21/2025,15000,146161,6351,Hyderabad,FLASH15,Approved by CMO
+CMP018,Summer Push Apr 2025,Facebook Ads,4/1/2025,4/10/2025,60000,794056,26428,All India,,
+CMP019,Festive Push Apr 2025,Influencer,4/3/2025,4/21/2025,25000,349328,5650,Hyderabad,FEST20,
+CMP020,Flash Sale Push May 2025,Instagram Ads,5/4/2025,5/21/2025,60000,1356046,48631,All India,,
+CMP021,Summer Push May 2025,Google Ads,5/5/2025,5/22/2025,120000,2230135,82014,All India,WELCOME10,
+CMP022,Flash Sale Push May 2025,Email,5/5/2025,5/17/2025,25000,338720,12689,Pune,FEST20,
+CMP023,Flash Sale Push May 2025,Instagram Ads,5/3/2025,5/20/2025,40000,830003,26669,All India,,Approved by CMO
+CMP024,Festive Push Jun 2025,Facebook Ads,6/4/2025,6/16/2025,60000,960238,18583,All India,EOSS30,Budget revised mid-flight
+CMP025,End of Season Push Jun 2025,Instagram Ads,6/1/2025,6/20/2025,80000,1600569,38417,Pune,EOSS30,
+CMP026,Wedding Season Push Jun 2025,Google Ads,6/1/2025,6/9/2025,40000,426869,11431,All India,,Approved by CMO
+CMP027,End of Season Push Jul 2025,Instagram Ads,7/3/2025,7/22/2025,15000,256364,2657,All India,FEST20,
+CMP028,End of Season Push Jul 2025,Google Ads,7/1/2025,7/13/2025,40000,685506,17847,Pune,SUMMER25,Rerun of last month
+CMP029,New Arrivals Push Jul 2025,Instagram Ads,7/6/2025,7/26/2025,25000,211341,3373,All India,WELCOME10,
+CMP030,End of Season Push Jul 2025,Google Ads,7/5/2025,7/24/2025,15000,121795,4810,Hyderabad,FEST20,Rerun of last month
+CMP031,Flash Sale Push Aug 2025,Google Ads,8/1/2025,8/14/2025,40000,393489,11066,All India,FLASH15,Approved by CMO
+CMP032,Wedding Season Push Aug 2025,Google Ads,8/2/2025,8/12/2025,25000,542052,15838,Delhi,FLASH15,Budget revised mid-flight
+CMP033,Festive Push Aug 2025,Facebook Ads,8/5/2025,8/14/2025,40000,620710,14527,Delhi,SUMMER25,
+CMP034,Festive Push Aug 2025,Google Ads,8/1/2025,8/18/2025,15000,333995,14151,Pune,EOSS30,
+CMP035,Wedding Season Push Aug 2025,Instagram Ads,8/4/2025,8/9/2025,120000,2340277,81342,Delhi,FLASH15,Budget revised mid-flight
+CMP036,Festive Push Sep 2025,Instagram Ads,9/1/2025,9/19/2025,120000,1091341,25524,All India,,Approved by CMO
+CMP037,Festive Push Sep 2025,Facebook Ads,9/3/2025,9/14/2025,25000,489827,9884,Bangalore,FLASH15,Approved by CMO
+CMP038,Festive Push Sep 2025,Google Ads,9/1/2025,9/15/2025,40000,858489,20544,Delhi,SUMMER25,Approved by CMO
+CMP039,Flash Sale Push Oct 2025,Influencer,10/2/2025,10/7/2025,80000,1334627,51963,All India,FLASH15,Approved by CMO
+CMP040,Flash Sale Push Oct 2025,Instagram Ads,10/5/2025,10/21/2025,40000,596796,15168,All India,WELCOME10,Rerun of last month
+CMP041,End of Season Push Oct 2025,Instagram Ads,10/1/2025,10/11/2025,40000,609212,17715,All India,SUMMER25,Rerun of last month
+CMP042,New Arrivals Push Oct 2025,Facebook Ads,10/1/2025,10/19/2025,40000,577144,20056,All India,WELCOME10,
+CMP043,End of Season Push Nov 2025,Instagram Ads,11/1/2025,11/13/2025,40000,560812,10191,All India,EOSS30,Budget revised mid-flight
+CMP044,End of Season Push Nov 2025,Influencer,11/6/2025,11/12/2025,25000,463565,11603,Mumbai,FLASH15,Budget revised mid-flight
+CMP045,New Arrivals Push Nov 2025,Google Ads,11/1/2025,11/15/2025,80000,1842056,42412,Pune,SUMMER25,Rerun of last month
+CMP046,Flash Sale Push Nov 2025,Google Ads,11/5/2025,11/17/2025,15000,156108,4582,Delhi,,
+CMP047,End of Season Push Dec 2025,Google Ads,12/6/2025,12/16/2025,15000,256465,9394,Bangalore,SUMMER25,
+CMP048,Wedding Season Push Dec 2025,Instagram Ads,12/6/2025,12/16/2025,80000,1344783,52038,Hyderabad,SUMMER25,Budget revised mid-flight
+CMP049,Festive Push Dec 2025,Google Ads,12/3/2025,12/13/2025,80000,911513,22191,Hyderabad,FEST20,Approved by CMO
+CMP050,New Arrivals Push Dec 2025,Facebook Ads,12/5/2025,12/22/2025,120000,1323002,54015,All India,EOSS30,Budget revised mid-flight
